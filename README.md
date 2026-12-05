@@ -1,5 +1,6 @@
 # HMA UID Fake
 
+在上游基础上修复部分系统刷入死机等兼容性问题
 KernelSU module that makes the uid of an app hidden by HMA (or HMA-OSS) answer as if it did
 not exist:
 
